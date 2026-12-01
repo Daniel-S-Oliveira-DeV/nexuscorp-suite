@@ -1,0 +1,80 @@
+# ==========================================
+# Maven & Java
+# ==========================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==========================================
+# IDEs (VS Code, Eclipse, IntelliJ)
+# ==========================================
+.vscode/
+*.code-workspace
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ==========================================
+# Empacotamento jlink / jpackage
+# ==========================================
+dist/
+jpackage-output/
+runtime-image/
+*.exe
+*.msi
+*.deb
+*.rpm
+*.dmg
+
+# ==========================================
+# Dados Locais, Uploads, SQLite & Segredos
+# ==========================================
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.env
+.env.*
+application-local.yml
+application-secret.yml
+*.p12
+*.jks
+*.pem
+*.key
+*.crt
+
+# ==========================================
+# Sistema Operacional
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo

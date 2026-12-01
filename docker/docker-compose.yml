@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: nexuscorp-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: nexuscorp
+      POSTGRES_USER: nexus_admin
+      POSTGRES_PASSWORD: nexus_password_123
+    ports:
+      - "5432:5432"
+    volumes:
+      - nexuscorp_pgdata:/var/lib/postgresql/data
+
+volumes:
+  nexuscorp_pgdata:
