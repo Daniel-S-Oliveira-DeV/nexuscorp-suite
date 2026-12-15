@@ -1,0 +1,159 @@
+.brand-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-accent-fg;
+}
+
+.page-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.field-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.muted-hint {
+    -fx-font-size: 12px;
+    -fx-text-fill: -color-fg-muted;
+}
+
+.login-card {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.error-banner {
+    -fx-background-color: -color-danger-subtle;
+    -fx-text-fill: -color-danger-fg;
+    -fx-padding: 8 10 8 10;
+    -fx-background-radius: 6px;
+    -fx-font-size: 12px;
+}
+
+.topbar {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: transparent transparent -color-border-default transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.topbar-brand {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-accent-fg;
+    -fx-padding: 0 12 0 4;
+}
+
+.search-trigger-btn {
+    -fx-min-width: 240px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-color: -color-bg-default;
+    -fx-border-color: -color-border-default;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.sidebar {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: transparent -color-border-default transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.user-profile-box {
+    -fx-background-color: -color-bg-default;
+    -fx-border-color: -color-border-muted;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.user-name {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-nav-btn {
+    -fx-background-color: transparent;
+    -fx-padding: 9 12 9 12;
+    -fx-background-radius: 6px;
+    -fx-graphic-text-gap: 10px;
+    -fx-cursor: hand;
+}
+
+.sidebar-nav-btn:hover {
+    -fx-background-color: -color-bg-default;
+}
+
+.sidebar-nav-btn-active {
+    -fx-background-color: -color-accent-subtle;
+    -fx-text-fill: -color-accent-fg;
+    -fx-font-weight: bold;
+}
+
+.ws-badge {
+    -fx-padding: 4 10 4 10;
+    -fx-background-radius: 12px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.ws-online {
+    -fx-background-color: -color-success-subtle;
+    -fx-text-fill: -color-success-fg;
+}
+
+.ws-offline {
+    -fx-background-color: -color-warning-subtle;
+    -fx-text-fill: -color-warning-fg;
+}
+
+.massive-banner {
+    -fx-background-color: #b91c1c;
+}
+
+.massive-banner-title {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.massive-banner-msg {
+    -fx-text-fill: #fee2e2;
+    -fx-font-size: 12px;
+}
+
+.massive-banner-btn {
+    -fx-background-color: white;
+    -fx-text-fill: #991b1b;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+}
+
+.kpi-card {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.kpi-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: -color-fg-muted;
+}
+
+.kpi-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.kpi-accent { -fx-border-color: -color-accent-emphasis; }
+.kpi-success { -fx-border-color: -color-success-emphasis; }
+.kpi-danger { -fx-border-color: -color-danger-emphasis; }
+.kpi-warning { -fx-border-color: -color-warning-emphasis; }
+
+.palette-category {
+    -fx-font-size: 11px;
+    -fx-text-fill: -color-fg-muted;
+}

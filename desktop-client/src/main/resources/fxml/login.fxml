@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.com.nexuscorp.desktop.ui.LoginViewController"
+      spacing="18" alignment="CENTER" styleClass="login-root">
+    <padding>
+        <Insets top="32" right="36" bottom="28" left="36"/>
+    </padding>
+
+    <VBox spacing="4" alignment="CENTER">
+        <Label text="NEXUSCORP SUITE" styleClass="brand-title"/>
+        <Label text="ITSM • CMDB • IWMS Corporativo" styleClass="muted-hint"/>
+    </VBox>
+
+    <VBox spacing="12" styleClass="login-card">
+        <padding>
+            <Insets top="20" right="22" bottom="22" left="22"/>
+        </padding>
+
+        <VBox spacing="4">
+            <Label text="Servidor (Intranet / HTTPS)" styleClass="field-label"/>
+            <TextField fx:id="serverUrlField" promptText="http://localhost:8080"/>
+        </VBox>
+
+        <VBox spacing="4">
+            <Label text="Login Corporativo" styleClass="field-label"/>
+            <TextField fx:id="loginField" promptText="admin" onAction="#onEntrar"/>
+        </VBox>
+
+        <VBox spacing="4">
+            <Label text="Senha" styleClass="field-label"/>
+            <PasswordField fx:id="senhaField" promptText="••••••••" onAction="#onEntrar"/>
+        </VBox>
+
+        <Label fx:id="erroLabel" wrapText="true" styleClass="error-banner"/>
+
+        <HBox spacing="10" alignment="CENTER">
+            <Button fx:id="entrarButton" text="Entrar na Plataforma" onAction="#onEntrar"
+                    defaultButton="true" maxWidth="Infinity" HBox.hgrow="ALWAYS" styleClass="accent"/>
+            <ProgressIndicator fx:id="loadingIndicator" prefWidth="24" prefHeight="24"/>
+        </HBox>
+    </VBox>
+
+    <Label fx:id="versaoLabel" styleClass="muted-hint"/>
+</VBox>

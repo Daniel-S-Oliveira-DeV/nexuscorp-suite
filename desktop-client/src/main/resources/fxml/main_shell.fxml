@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="br.com.nexuscorp.desktop.ui.MainShellController"
+            styleClass="shell-root">
+
+    <top>
+        <VBox>
+            <!-- Banner Global de Incidente Massivo -->
+            <HBox fx:id="bannerMassivoBox" spacing="14" alignment="CENTER_LEFT" styleClass="massive-banner">
+                <padding>
+                    <Insets top="10" right="18" bottom="10" left="18"/>
+                </padding>
+                <VBox spacing="2" HBox.hgrow="ALWAYS">
+                    <Label fx:id="bannerMassivoTitulo" styleClass="massive-banner-title"/>
+                    <Label fx:id="bannerMassivoMensagem" wrapText="true" styleClass="massive-banner-msg"/>
+                </VBox>
+                <Button fx:id="bannerAfetadoButton" text="Também estou afetado"
+                        onAction="#onMarcarTambemAfetado" styleClass="massive-banner-btn"/>
+            </HBox>
+
+            <!-- Barra Superior Principal -->
+            <HBox spacing="12" alignment="CENTER_LEFT" styleClass="topbar">
+                <padding>
+                    <Insets top="10" right="18" bottom="10" left="18"/>
+                </padding>
+
+                <Label text="NEXUSCORP" styleClass="topbar-brand"/>
+
+                <Button text="Busca Rápida (Ctrl+K)" onAction="#onAbrirPaleta" styleClass="search-trigger-btn"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Label fx:id="wsStatusLabel" text="Conectando..." styleClass="ws-badge"/>
+                <Button fx:id="offlineQueueButton" text="Offline (0)" onAction="#onAbrirFilaOffline" styleClass="flat-btn"/>
+                <Button fx:id="temaButton" text="Tema Claro" onAction="#onAlternarTema" styleClass="flat-btn"/>
+                <Button text="Sair" onAction="#onSair" styleClass="flat-btn"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <left>
+        <VBox spacing="12" prefWidth="240" styleClass="sidebar">
+            <padding>
+                <Insets top="16" right="12" bottom="16" left="12"/>
+            </padding>
+
+            <VBox spacing="2" styleClass="user-profile-box">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+                <Label fx:id="usuarioNomeLabel" styleClass="user-name"/>
+                <Label fx:id="usuarioMetaLabel" styleClass="muted-hint"/>
+            </VBox>
+
+            <Separator/>
+
+            <VBox fx:id="sidebarMenu" spacing="4" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area"/>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_LEFT" styleClass="topbar">
+            <padding>
+                <Insets top="6" right="16" bottom="6" left="16"/>
+            </padding>
+            <Label fx:id="statusBarLabel" text="Pronto" styleClass="muted-hint"/>
+        </HBox>
+    </bottom>
+</BorderPane>
